@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SarkariRank has moved to ExamKhiladi.com</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;display:flex;align-items:center;
+justify-content:center;background:#f4f4f4;
+font-family:system-ui,sans-serif;padding:1rem}
+.wrap{max-width:420px;width:100%;text-align:center}
+.icon{width:64px;height:64px;border-radius:50%;
+background:#EEF2FF;margin:0 auto 1.5rem;
+display:flex;align-items:center;justify-content:center;font-size:28px}
+h1{font-size:24px;font-weight:600;color:#111;margin-bottom:.75rem}
+.sub{font-size:15px;color:#555;line-height:1.6;margin-bottom:1.75rem}
+.card{background:#fff;border:1px solid #E5E7EB;
+border-radius:12px;padding:1.25rem;margin-bottom:1.25rem}
+.timer{font-size:52px;font-weight:700;color:#111;line-height:1}
+.label{font-size:12px;color:#9CA3AF;margin-bottom:4px}
+.btn{display:block;background:#4F46E5;color:#fff;
+text-decoration:none;padding:13px 20px;border-radius:8px;
+font-size:15px;font-weight:500;margin-bottom:10px}
+.note{font-size:12px;color:#9CA3AF}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="icon">→</div>
+  <h1>SarkariRank is now<br>ExamKhiladi.com</h1>
+  <p class="sub">Same daily govt job updates.<br>New name. Better experience.</p>
+  <div class="card">
+    <p class="label">Redirecting in</p>
+    <p class="timer" id="t">10</p>
+    <p class="label">seconds</p>
+  </div>
+  <a class="btn" href="https://examkhiladi.com">
+    Visit ExamKhiladi.com now →
+  </a>
+  <p class="note">sarkarirank.com → examkhiladi.com</p>
+</div>
+<script>
+let n=10,el=document.getElementById('t');
+let iv=setInterval(()=>{
+  el.textContent=--n;
+  if(n<=0){clearInterval(iv);location.href='https://examkhiladi.com'}
+},1000);
+</script>
+</body>
+</html>
